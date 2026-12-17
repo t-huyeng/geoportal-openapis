@@ -110,7 +110,7 @@
  {
   "id": "344",
   "url": "https://www.geoportal.rlp.de/spatial-objects/344",
-  "name": "protectedsites",
+  "name": "wfs inspire protectedsites",
   "rawOpenAPI": "https://www.geoportal.rlp.de/spatial-objects/344/api"
  },
  {
@@ -482,13 +482,13 @@
  {
   "id": "536",
   "url": "https://www.geoportal.rlp.de/spatial-objects/536",
-  "name": "Kompensationsverzeichnis WFS",
+  "name": "Kompensationsverzeichnis",
   "rawOpenAPI": "https://www.geoportal.rlp.de/spatial-objects/536/api"
  },
  {
   "id": "537",
   "url": "https://www.geoportal.rlp.de/spatial-objects/537",
-  "name": "Biotopkartierung von Rheinland-Pfalz",
+  "name": "WFS Biotopkartierung Rheinland-Pfalz",
   "rawOpenAPI": "https://www.geoportal.rlp.de/spatial-objects/537/api"
  },
  {
@@ -962,13 +962,13 @@
  {
   "id": "657",
   "url": "https://www.geoportal.rlp.de/spatial-objects/657",
-  "name": "Biotope",
+  "name": "WFS Inspire Biotope",
   "rawOpenAPI": "https://www.geoportal.rlp.de/spatial-objects/657/api"
  },
  {
   "id": "658",
   "url": "https://www.geoportal.rlp.de/spatial-objects/658",
-  "name": "Schutzgebiete",
+  "name": "WFS Inspire Schutzgebiete",
   "rawOpenAPI": "https://www.geoportal.rlp.de/spatial-objects/658/api"
  },
  {
@@ -1090,6 +1090,18 @@
   "url": "https://www.geoportal.rlp.de/spatial-objects/693",
   "name": "Landbedeckung Rheinland-Pfalz",
   "rawOpenAPI": "https://www.geoportal.rlp.de/spatial-objects/693/api"
+ },
+ {
+  "id": "694",
+  "url": "https://www.geoportal.rlp.de/spatial-objects/694",
+  "name": "WEA-Ausschlusszonen WOM Z 163j LEP IV 4.TF",
+  "rawOpenAPI": "https://www.geoportal.rlp.de/spatial-objects/694/api"
+ },
+ {
+  "id": "695",
+  "url": "https://www.geoportal.rlp.de/spatial-objects/695",
+  "name": "FGG: Fachinformationssystem Geogefahren",
+  "rawOpenAPI": "https://www.geoportal.rlp.de/spatial-objects/695/api"
  },
  {
   "id": "74",
