@@ -30,6 +30,54 @@
   "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/1011/api"
  },
  {
+  "id": "1016",
+  "url": "https://www.geoportal.hessen.de/spatial-objects/1016",
+  "name": "WFS Strassendaten Hessen",
+  "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/1016/api"
+ },
+ {
+  "id": "1020",
+  "url": "https://www.geoportal.hessen.de/spatial-objects/1020",
+  "name": "Feuerwehren Odenwaldkreis",
+  "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/1020/api"
+ },
+ {
+  "id": "1022",
+  "url": "https://www.geoportal.hessen.de/spatial-objects/1022",
+  "name": "INSPIRE Kindertageseinrichtungen Odenwaldkreis",
+  "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/1022/api"
+ },
+ {
+  "id": "1023",
+  "url": "https://www.geoportal.hessen.de/spatial-objects/1023",
+  "name": "INSPIRE Feuerwehren Odenwaldkreis",
+  "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/1023/api"
+ },
+ {
+  "id": "1026",
+  "url": "https://www.geoportal.hessen.de/spatial-objects/1026",
+  "name": "WFS-Dienst Flächennutzungsplan der Gemeinde Großenlüder (INSPIRE)",
+  "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/1026/api"
+ },
+ {
+  "id": "1029",
+  "url": "https://www.geoportal.hessen.de/spatial-objects/1029",
+  "name": "WFS-Dienst Bebauungspläne der Gemeinde Großenlüder (INSPIRE)",
+  "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/1029/api"
+ },
+ {
+  "id": "1032",
+  "url": "https://www.geoportal.hessen.de/spatial-objects/1032",
+  "name": "WFS-Dienst Flächennutzungsplan der Gemeinde Eichenzell (INSPIRE)",
+  "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/1032/api"
+ },
+ {
+  "id": "1034",
+  "url": "https://www.geoportal.hessen.de/spatial-objects/1034",
+  "name": "WFS-Dienst Bebauungspläne der Gemeinde Eichenzell (INSPIRE)",
+  "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/1034/api"
+ },
+ {
   "id": "262",
   "url": "https://www.geoportal.hessen.de/spatial-objects/262",
   "name": "Gewässernetz Hessen",
@@ -46,12 +94,6 @@
   "url": "https://www.geoportal.hessen.de/spatial-objects/265",
   "name": "Produktions- und Industrieanlagen Hessen",
   "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/265/api"
- },
- {
-  "id": "267",
-  "url": "https://www.geoportal.hessen.de/spatial-objects/267",
-  "name": "Lebensräume und Biotope in Hessen",
-  "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/267/api"
  },
  {
   "id": "268",
@@ -210,10 +252,46 @@
   "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/487/api"
  },
  {
+  "id": "488",
+  "url": "https://www.geoportal.hessen.de/spatial-objects/488",
+  "name": "Flächennutzungspläne Gemeinde Freiensteinau",
+  "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/488/api"
+ },
+ {
+  "id": "489",
+  "url": "https://www.geoportal.hessen.de/spatial-objects/489",
+  "name": "Flächennutzungspläne Gemeinde Gemünden",
+  "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/489/api"
+ },
+ {
+  "id": "491",
+  "url": "https://www.geoportal.hessen.de/spatial-objects/491",
+  "name": "Flächennutzungspläne Gemeinde Grebenhain",
+  "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/491/api"
+ },
+ {
+  "id": "492",
+  "url": "https://www.geoportal.hessen.de/spatial-objects/492",
+  "name": "Flächennutzungspläne Stadt Herbstein",
+  "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/492/api"
+ },
+ {
   "id": "494",
   "url": "https://www.geoportal.hessen.de/spatial-objects/494",
   "name": "Flächennutzungspläne Stadt Kirtorf",
   "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/494/api"
+ },
+ {
+  "id": "496",
+  "url": "https://www.geoportal.hessen.de/spatial-objects/496",
+  "name": "Flächennutzungspläne Gemeinde Lautertal",
+  "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/496/api"
+ },
+ {
+  "id": "498",
+  "url": "https://www.geoportal.hessen.de/spatial-objects/498",
+  "name": "Flächennutzungspläne Stadt Schotten",
+  "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/498/api"
  },
  {
   "id": "499",
@@ -226,6 +304,18 @@
   "url": "https://www.geoportal.hessen.de/spatial-objects/500",
   "name": "Flächennutzungspläne Stadt Ulrichstein",
   "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/500/api"
+ },
+ {
+  "id": "501",
+  "url": "https://www.geoportal.hessen.de/spatial-objects/501",
+  "name": "Flächennutzungspläne Gemeinde Wartenberg",
+  "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/501/api"
+ },
+ {
+  "id": "502",
+  "url": "https://www.geoportal.hessen.de/spatial-objects/502",
+  "name": "Flächennutzungspläne Stadt Lauterbach",
+  "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/502/api"
  },
  {
   "id": "505",
@@ -1152,6 +1242,12 @@
   "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/893/api"
  },
  {
+  "id": "898",
+  "url": "https://www.geoportal.hessen.de/spatial-objects/898",
+  "name": "Bebauungspläne Stadt Lauterbach",
+  "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/898/api"
+ },
+ {
   "id": "900",
   "url": "https://www.geoportal.hessen.de/spatial-objects/900",
   "name": "Bebauungspläne der Stadt Schotten",
@@ -1270,12 +1366,6 @@
   "url": "https://www.geoportal.hessen.de/spatial-objects/923",
   "name": "WFS Blau-Grüne Indikatoren",
   "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/923/api"
- },
- {
-  "id": "924",
-  "url": "https://www.geoportal.hessen.de/spatial-objects/924",
-  "name": "WFS FF-PV-Potenzialflächenanalyse (Ergebnis)",
-  "rawOpenAPI": "https://www.geoportal.hessen.de/spatial-objects/924/api"
  },
  {
   "id": "925",
